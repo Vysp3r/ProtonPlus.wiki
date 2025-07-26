@@ -12,9 +12,12 @@ Or can be set Persistent with:
 
 `sudo setsebool -P selinuxuser_execmod 1`
 
-### NixOS
+### NixOS schema 'com.vysp3r.ProtonPlus.State' is not installed issue
 
-`{
+If you encounter this issue, simply add the following override to your nix-flatpak config.
+
+```nix
+{
     ...
     overrides = {
         ...
@@ -24,5 +27,6 @@ Or can be set Persistent with:
             };
         };
     }
-}`
+}
+```
 
