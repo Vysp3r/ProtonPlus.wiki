@@ -12,3 +12,17 @@ Or can be set Persistent with:
 
 `sudo setsebool -P selinuxuser_execmod 1`
 
+### NixOS
+
+`{
+    ...
+    overrides = {
+        ...
+        "com.vysp3r.ProtonPlus" = {
+            Environment = {
+                 GSETTINGS_SCHEMA_DIR = "/app/share/glib-2.0/schemas";
+            };
+        };
+    }
+}`
+
